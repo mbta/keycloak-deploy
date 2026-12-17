@@ -10,7 +10,7 @@ services:
       - KC_HTTP_ENABLED=true
       - KC_HOSTNAME_STRICT=false
       - KC_HEALTH_ENABLED=true
-      - KC_LOG_LEVEL=INFO,cz.integsoft:DEBUG,org.infinispan:DEBUG,org.jgroups:DEBUG
+      - KC_LOG_LEVEL=INFO,org.mbta:DEBUG,org.infinispan:DEBUG,org.jgroups:DEBUG
       - KC_DB=mariadb
       - KC_DB_URL_HOST=mariadb
       - KC_DB_URL_DATABASE=keycloak

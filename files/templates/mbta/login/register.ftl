@@ -233,14 +233,6 @@
 	                </div>
 	            </#if>
 	            
-	            <div class="form-group hidden">
-	            	<input type="text" value="" class="form-input" name="token" id="token">
-	            </div>
-	            
-	            <div class="form-group hidden">
-	            	<input type="checkbox" class="form-input" name="robot" id="robot">
-	            </div>
-	            
 	            <div class="form-group submit-group">
 					<input type="submit" value="${msg("doRegister")}" id="submit" class="${properties.kcButtonClass!} ${properties.kcButtonPrimaryClass!} ${properties.kcButtonLargeClass!}"/>
 					<a href="${url.loginUrl}" class="back-link">${kcSanitize(msg("backToLoginRegistration"))?no_esc}</a>
